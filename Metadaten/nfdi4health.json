@@ -17,7 +17,7 @@
     ],
     "ids": [
       {
-        "identifier": "10.5281/zenodo.24626828",
+        "identifier": "10.5281/zenodo.24651039",
         "typeGeneral": "Dataset",
         "relationType": "A references B",
         "scheme": "DOI"
@@ -91,7 +91,7 @@
         },
         "label": "CC BY 4.0 (Creative Commons Attribution 4.0 International)"
       },
-      "version": "2026-11-28"
+      "version": "2026-11-29"
     },
     "webpage": "",
     "contributors": [
