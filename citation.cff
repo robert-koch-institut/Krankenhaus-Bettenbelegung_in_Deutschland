@@ -11,7 +11,7 @@ abstract: >-
   Betten bereitgestellt. Ziel ist es, frühzeitig eine Überlastung auf Normalstationen
   in deutschen Krankenhäusern auf Stadt-, Kreis- und Landesebene zu erkennen und gegensteuern
   zu können.
-date-released: '2026-12-10'
+date-released: '2026-12-11'
 keywords:
   - Hospitalization
   - Krankenhauseinweisung
@@ -27,8 +27,8 @@ keywords:
   - Epidemiology
 message: Cite me!
 license: CC-BY-4.0
-doi: 10.5281/zenodo.25050034
-version: '2026-12-10'
+doi: 10.5281/zenodo.25089526
+version: '2026-12-11'
 authors:
   - name: Robert Koch-Institut
     website: http://www.rki.de/
